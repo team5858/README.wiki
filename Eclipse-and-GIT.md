@@ -12,7 +12,7 @@ You now have the "Configure Git Repository" form. Git keeps all of its repositor
   - Now add the name of the repository. For instance "C:\Users\ccantrell\git\FunCode"
   - Click Finish
 
-PICTURE
+!(https://github.com/team5858/README/blob/master/ConfigureGitRepository.jpg)[]
 
 Eclipse has moved the project to the new directory for you.
 
