@@ -21,4 +21,4 @@ I have tried various options through the Eclipse UI. But Eclipses seems to want 
   - Add your username/password.
   - Right click on the repo in the GIT perspective.
   - Click "Import projects ..." and "Finish".
-  - Switch back to the Java perspective. The new project is there as a "general" project.
+  - Switch back to the Java perspective. The new project is in the tree on the left.
