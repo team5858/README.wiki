@@ -1,38 +1,24 @@
 # How do I move my local Eclipse project to GIT?
 
-Remember that GIT is a distributed versioning system. You will have a local repo directory on your computer tied to a remote repo on the GIT server.
+I have tried various options through the Eclipse UI. But Eclipses seems to want a "myProject/myProject" directory structure instead of a plain "myProject" one. Frustrating. So here is what I do:
 
-  - Right click on your project in Eclipse.
-  - Pick team->ShareProject
-  - If you have multiple control plugins installed (like SVN and GIT) then Eclipse will ask you to pick. Pick GIT.
-
-You now have the "Configure Git Repository" form. Git keeps all of its repositories in a central repository directory. This form allows you to create a new repository within the central directory.
-  - Click on "Create..."
-  - Browse to Git's central directory. For me it is "C:\Users\ccantrell\git"
-  - Now add the name of the repository. For instance "C:\Users\ccantrell\git\FunCode"
-  - Click Finish
-
-![https://github.com/team5858/README/blob/master/ConfigureGitRepository.jpg](https://github.com/team5858/README/blob/master/ConfigureGitRepository.jpg)
-
-Eclipse has moved the project to the new directory for you.
-
-Next you need to create the project in your GIT area using the web browser.
-  - Click on New to create a new repo with the web browser
-  - Click the box to initialize it with a README
-  - Click on "Clone or download"
-  - Click the button beside the URL to copy it to the clipboard
-
-Back to Eclipse.
-  - Right click the project
-  - Pick team->commit
-  - Drag all files from Unstaged to staged
-  - Give a commit message
-  - Click "Commit and Push"
-
-You will get a dialog with info about where to link this project. Eclipse will use the info you just copied into your clipboard. Add user and password.
-
-Click "Next" and "Next" again
-
-
+  - Use the file explorer to copy the Eclipse project directory to another location.
+  - Delete the local project from Eclipse.
+  - Use the GIT web interface to create a new project with the EXACT same name as the directory you just copied.
+  - Be sure to click the box to initialize the project with a README.
+  - Clone the project from GIT (see below).
+  - Copy the contents of the saved directory to the new project directory.
+  - Restart Eclipse.
+  - Push the new files to the repository.
 
 # How do I pull an existing GIT project into Eclipse?
+
+  - Use the GIT web interface to "Clone or download" your project.
+  - Click the button to the right of the URL to copy the URL to the clipboard.
+  - Open the GIT perspective in Eclipse.
+  - Click on "Clone a git repository and add to this view"
+  - The information from the clipboard will fill out the form. 
+  - Add your username/password.
+  - Right click on the repo in the GIT perspective.
+  - Click "Import projects ..." and "Finish".
+  - Switch back to the Java perspective. The new project is there as a "general" project.
