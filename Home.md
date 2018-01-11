@@ -1,1 +1,1 @@
-This wiki has some hints and how-tos.
+Have a look at the README file for this repo.
